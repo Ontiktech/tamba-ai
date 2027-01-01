@@ -4,6 +4,8 @@
 
 Tamba keeps your calendar, chases replies, watches prices, and asks before anything goes out in your name. This repository is the **frontend demo**. It runs on sample data in your browser, so there is no account, server or API key to set up.
 
+**[Open the live demo](https://tamba-ai.vercel.app)**
+
 ![Home: decisions waiting, tracks under way and today's schedule](docs/images/home.webp)
 
 ## Run it
@@ -122,7 +124,7 @@ web/
 
 **Connecting a backend:** screens only talk to an HTTP API, so you answer the same requests and set `NEXT_PUBLIC_API_URL`. [BACKEND.md](web/docs/BACKEND.md) lists every endpoint.
 
-**Deploying:** import the repository on [Vercel](https://vercel.com/new) and set **Root Directory** to `web`. No environment variables are needed for the demo.
+**Deploying:** import the repository on [Vercel](https://vercel.com/new) and set **Root Directory** to `web`. No environment variables are needed for the demo. To deploy from your computer instead, run `npx vercel --prod` in `web/`.
 
 ## Credits
 
